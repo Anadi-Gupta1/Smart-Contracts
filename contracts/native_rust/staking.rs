@@ -1,0 +1,1 @@
+// Native Rust Staking Contract
